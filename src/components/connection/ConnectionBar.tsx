@@ -18,7 +18,7 @@ export function ConnectionBar({
   ip,
   port,
   connectionStatus,
-  operatingMode,
+  operatingMode: _operatingMode,
   lastUpdated,
   lastError,
   onConnect,
